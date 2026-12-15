@@ -20,10 +20,10 @@
   "homepage": "https://github.com/dswistowski/surge-sh-action#readme",
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "surge": "^0.56.0"
+    "surge": "^0.59.0"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0"
+    "@vercel/ncc": "^0.45.1"
   },
   "engines": {
     "node": ">=24"
